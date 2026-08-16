@@ -1,5 +1,32 @@
-# kyper_dev
-> A Next.js + TypeScript monorepo that runs an autonomous code-generation agent (frontend + Socket.IO agent microservice).
+<p align="center">
+  <img src="./.github/readme-assets/signal.gif" alt="Animated signal / product visual for kyper_dev" width="100%" />
+</p>
+
+<h1 align="center">kyper_dev</h1>
+
+<p align="center"><strong>A Next.js + TypeScript monorepo that runs an autonomous code-generation agent (frontend + Socket.IO agent microservice).</strong></p>
+
+<p align="center"><code>REPO//SIGNAL</code> · <code>SIGNAL / PRODUCT</code> · <code>LOOPING README EXPERIENCE</code></p>
+
+## Live signal
+
+| Lens | Readout |
+| --- | --- |
+| Portfolio lane | **SIGNAL / PRODUCT** |
+| Code surface | **107** tracked files observed |
+| Primary materials | **React TSX, Markdown, JavaScript, TypeScript** |
+| Verification | **0** test-related files observed |
+
+> A moving scan of the project surface. The animated frame above is a lightweight visual signature; the sections below remain the source of truth for implementation details.
+
+## Motion map
+
+`SIGNAL` → `SHAPE` → `RELEASE`
+
+Use the animated banner as the first signal, then move into the implementation dossier. The recommended next step is to verify the documented setup command against the repository scripts before extending the project.
+
+<details open>
+<summary><strong>Open the full project dossier</strong></summary>
 
 ## Overview
 Kyper Dev (aka DevAgent AI) is a monorepo containing a Next.js frontend and a Socket.IO-based agent microservice under mini-services/agent-service. The agent uses OpenRouter-backed models to generate project files, persists API keys and generated projects via Prisma, and streams live updates to the UI. The repository includes deployment manifests and helper scripts for Render.
@@ -117,3 +144,9 @@ Contributors working with this repository should treat persisted API keys and DB
   - Replace hard-coded DB paths with environment-configured DATABASE_URL.
 
 There is no explicit CONTRIBUTING.md in the supplied excerpts; standard GitHub flow (fork → branch → PR) is the suggested approach for contributions.
+
+</details>
+
+---
+
+<p align="center"><sub>README motion system · visual layer by RepoSignal · implementation details remain project-specific</sub></p>
